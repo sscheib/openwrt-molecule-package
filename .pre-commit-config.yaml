@@ -117,7 +117,7 @@ repos:
           # renovate: datasource=npm
           - '@eslint/js@10.0.1'
           # renovate: datasource=npm
-          - '@eslint/json@2.1.1'
+          - '@eslint/json@2.1.2'
           # renovate: datasource=npm
           - 'globals@17.14.0'
 
