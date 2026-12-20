@@ -15,7 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
         - 'astral-sh/setup-uv@v10.3.3'
-        - 'davidanson/markdownlint-cli2-action@v25.0.0'
+        - 'davidanson/markdownlint-cli2-action@v25.1.0'
         - 'gitleaks/gitleaks-action@v3.0.0'
         - 'j178/prek-action@v3.1.0'
         - 'step-security/harden-runner@v2.22.4'
@@ -63,9 +63,9 @@ dependencies:
         commit: 'sha1-ad51787758d9654d5a75150a89a6fa9b3ccef95e'
         owner_id: 19383787
         repo_id: 215775505
-    'davidanson/markdownlint-cli2-action@v25.0.0':
-        ref: 'v25.0.0'
-        commit: 'sha1-696eb3f2509270d7b882d2aa68347bc676e7af34'
+    'davidanson/markdownlint-cli2-action@v25.1.0':
+        ref: 'v25.1.0'
+        commit: 'sha1-3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7'
         owner_id: 1828270
         repo_id: 329203602
     'dawidd6/action-download-artifact@v28':
